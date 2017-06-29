@@ -32,10 +32,3 @@ List of available APIs:
 
 ### Note:   
     1. All prices are in INR, unless otherwise mentioned
-
-#### Deprecation Notice
-
-The following APIs are now deprecated and will be removed in a subsequent release:
-
-1. `GET /main/city_list`
-2. `GET /main/{city_name}/{fuel_type}/price`
