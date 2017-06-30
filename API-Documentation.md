@@ -9,14 +9,14 @@ List of available APIs:
     Lists all cities for which data is currently available  
     **Example:**  
       Sample endpoint: `GET cities`    
-      Response: `{ "cities": ["Bengaluru", "Pune", "Delhi",...] }`
+      Response: `{ "cities": ["Bangalore", "Pune", "New Delhi",...] }`
 
 2. #### List fuel types  
     `GET /fuel_types`  
     Lists all supported fuel types  
     **Example:**  
       Sample endpoint: `GET /fuel_types`    
-      Response: `{ "fuel_types": ["Petrol", "Diesel", "CNG"] }`
+      Response: `{ "fuel_types": ["petrol", "diesel"] }`
 
 3. #### Fetch fuel prices   
     `GET /price?city={city_name}&fuel_type={fuel_type}`  
@@ -28,7 +28,7 @@ List of available APIs:
       Response: `{ "city": "mumbai", "petrol": 76.7 }`  
     **Example 2:**  
       Sample endpoint: `GET /price?city=mumbai`    
-      Response: `{ "city": "mumbai", "Petrol": 76.7, "Diesel": 59.95, "CNG": 43.45 }`  
+      Response: `{ "city": "mumbai", "petrol": 76.7, "diesel": 59.95 }`  
 
 ### Note:   
     1. All prices are in INR, unless otherwise mentioned
